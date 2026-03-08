@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Trading Platform Simulator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div id="topbar">
+
+<button id="symbolBtn">Symbol</button>
+<button id="compareBtn">Compare</button>
+
+<button id="tf1m">1m</button>
+<button id="tf5m">5m</button>
+
+<button id="candleBtn">Candles</button>
+<button id="indicatorBtn">Indicators</button>
+
+</div>
+
+<!-- LEFT TOOLS -->
+
+<div id="leftTools">
+<div class="tool" onclick="setTool('cross')">+</div>
+<div class="tool" onclick="setTool('dot')">●</div>
+<div class="tool" onclick="setTool('circle')">◯</div>
+<div class="tool" onclick="setTool('arrow')">➤</div>
+<div class="tool" onclick="setTool('trend')">／</div>
+<div class="tool" onclick="setTool('erase')">⌫</div>
+</div>
+
+<!-- RIGHT PRICE PANEL -->
+
+<div id="rightPanel"></div>
+
+<!-- CHART -->
+
+<div id="chartArea">
+<canvas id="chartCanvas"></canvas>
+</div>
+
+<!-- BOTTOM BAR -->
+
+<div id="bottomBar">
+<button>1D</button>
+<button>5D</button>
+<button>1M</button>
+<button>YTD</button>
+<button>ALL</button>
+</div>
+
+<!-- OHLC -->
+
+<div id="ohlc"></div>
+
+<script src="chart.js"></script>
+
+</body>
+</html>
